@@ -16,7 +16,6 @@ const Home = () => {
         );
         let data = await res.json();
 
-        // If no results, try filtering by ingredient
         if (!data.meals) {
           res = await fetch(
             `https://www.themealdb.com/api/json/v1/1/filter.php?i=${query}`

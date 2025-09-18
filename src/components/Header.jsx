@@ -135,7 +135,7 @@ const NavButtons = styled.nav`
   a {
     text-decoration: none;
     background: white;
-    color: #ff5e62;
+    color: #ec4d4fff;
     padding: 8px 16px;
     border-radius: 20px;
     font-weight: 600;

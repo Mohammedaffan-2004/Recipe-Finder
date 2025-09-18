@@ -28,6 +28,7 @@ Powered by the [TheMealDB API](https://www.themealdb.com/).
 - **Styling**: styled-components
 - **Icons**: react-icons
 - **API**: [TheMealDB](https://www.themealdb.com/api.php)
+- **All about cooking recipe**
 
 ---
 

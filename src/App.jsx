@@ -1,7 +1,7 @@
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Home from "./Pages/Home";
-import Ingredients from "./pages/Ingredients";
-import Favorites from "./pages/Favorites";
+import Ingredients from "./Pages/Ingredients";
+import Favorites from "./Pages/Favorites";
 import Header from "./components/Header";
 import styled from "styled-components";
 
